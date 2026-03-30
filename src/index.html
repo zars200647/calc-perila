@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Калькулятор перил </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Калькулятор перил V1.0</h1>
+    <nav class="nav">
+        <a href="#" class="main-link">Главная</a>
+        <a href="#" class="about-link">О нас</a>
+        <a href="#" class="footer-link">Контакты</a>
+    </nav>
+</header>
+<main>
+    <h2 class="title">Онлайн-калькулятор расчета стоимости перил</h2>
+    <form id="calc-form">
+        <div class="calc-element">
+            <label for="length">Длина перил (м)</label>
+            <input id="length" type="number" placeholder="Введите длину">
+        </div>
+        <div class="calc-element">
+            <label for="height">Высота перил</label>
+            <input id="height" type="number" placeholder="Введите высоту">
+        </div>
+        <div class="calc-element">
+            <label for="material">Материал</label>
+            <select id="material">
+                <option value="steel">Нержавеющая сталь</option>
+                <option value="wood">Древесина</option>
+                <option value="glass">Стекло закаленное</option>
+                <option value="concrete">Бетон</option>
+            </select>
+        </div>
+        <div class="calc-element">
+            <label>Тип ограждения:</label>
+            <div class="radio-group">
+                <label class="radio-container">
+                    <input type="radio" name="type" value="balcony" checked>
+                    <span class="custom-radio">Балкон</span>
+                </label>
+                <label class="radio-container">
+                    <input type="radio" name="type" value="stairs" >
+                    <span class="custom-radio" >Лестница</span>
+                </label>
+            </div>
+        </div>
+        <div class="calc-footer">
+            <button type="submit">Рассчитать стоимость</button>
+            <div id="result"></div>
+        </div>
+    </form>
+
+</main>
+<footer class="footer">
+ <p> &copy; 2026 Калькулятор перил. Все права защищены</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

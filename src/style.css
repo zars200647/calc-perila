@@ -1,0 +1,179 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+    /* Цвета */
+    --color-main: #2c3e50;
+    --color-hover:  #85929e;
+    --color-bg: #696969;
+    --color-bgform: #828282;
+    --color-btn: #CCCCCC;
+    --color-input-bg: #ced4da;
+
+    /* Отступы */
+    --gap-sm: 8px;
+    --gap-md: 15px;
+    --gap-form: 20px;
+    --gap-lg: 32px;
+
+    /* Скругления */
+    --radius-sm: 5px;
+    --radius-md: 10px;
+    --radius-lg: 20px;
+
+    /* Тени */
+    --shadow-main: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+header  {
+    max-width: 100%;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color-bgform);
+}
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-main);
+    font-family: 'Segoe UI',sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+main {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 20px;
+    flex: 1;
+}
+footer {
+    max-width: 100%;
+    padding: 20px 0;
+    display: flex;
+    background-color: var(--color-bgform);
+    justify-content: center;
+}
+.nav {
+    gap: var(--gap-lg) ;
+}
+.nav a {
+    color: var(--color-main);
+    text-decoration: none;
+}
+.nav a:hover {
+    color: var(--color-hover);
+}
+.title {
+    color: var(--color-main);
+    text-align: center;
+    font-size: 1.6rem;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+#calc-form {
+    background-color: var(--color-bgform);
+    box-shadow: var(--shadow-main);
+    padding: 20px;
+    border-radius: var(--radius-lg);
+}
+.calc-element {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+.calc-element label {
+    color: var(--color-main);
+    font-size: 14px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+input,select {
+    background-color: var(--color-input-bg);
+    color: var(--color-main);
+    padding: 10px;
+    border-radius: var(--gap-md);
+    border: 1px solid black;
+    outline: none;
+    font-size: 12px;
+    transition: all 0.3s ease;
+}
+.calc-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid var(--color-main);
+}
+.calc-footer button[type="submit"]{
+    width: auto;
+    padding: 12px 25px;
+    margin: 0;
+
+    border-radius: var(--gap-md);
+    border: none;
+    background-color: var(--color-main);
+    color: var(--color-btn);
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+#result {
+    text-align: right;
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--color-main);
+    flex-grow: 1;
+}
+.radio-group {
+    display: flex;
+    gap: var(--gap-sm);
+    margin-top: 10px;
+}
+.radio-container {
+    cursor: pointer;
+    flex: 1;
+}
+.radio-container input {
+    display: none;
+}
+.custom-radio {
+    display: block;
+    padding: 10px;
+    text-align: center;
+    background-color: var(--color-input-bg);
+    border: 1px solid var(--color-input-bg);
+    border-radius: var(--radius-sm);
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+.radio-container:hover .custom-radio {
+    background-color:  var(--color-bgform);
+}
+.radio-container input:checked + .custom-radio {
+    background-color: var(--color-bgform);
+    color: var(--color-main);
+    border-color: var(--color-main);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+button[type="submit"]:hover {
+    background-color:  var(--color-hover);
+    transform: translateY(-2px);
+}
+
+input:focus, select:focus {
+    border-color: var(--color-hover);
+    box-shadow: 0 0 5px var(--color-hover);
+     }
+input:focus,select:focus {}

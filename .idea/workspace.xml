@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="919cc5df-08ce-45c5-8458-e3de4ebff07c" name="Изменения" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/calc-perila.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/php.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/00-intro/00-goals.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/00-intro/01-roadmap.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/00-intro/02-tools.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/00-intro/02.1-claude-code.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/01-basics/00-how-web-works.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/01-basics/01-html-basics.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/01-basics/02-css-basics.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/01-basics/03-js-basics.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/01-basics/04-devtools.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/01-basics/05-git-basics.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/01-basics/tasks/task-01-html.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/01-basics/tasks/task-02-css.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/01-basics/tasks/task-03-js.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/02-server/00-linux-basics.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/02-server/01-ssh-connect.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/02-server/02-domain-free.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/02-server/03-nginx-install.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/02-server/04-ssl-letsencrypt.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/02-server/05-php-install.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/02-server/06-mysql-install.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/02-server/07-firewall.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/02-server/08-quick-setup.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/02-server/scripts/setup-server.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/02-server/tasks/task-01-ssh.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/02-server/tasks/task-02-domain.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/02-server/tasks/task-03-lemp.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/03-docker/00-why-docker.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/03-docker/01-docker-install.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/03-docker/02-docker-basics.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/03-docker/03-docker-compose.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/03-docker/04-wp-docker.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/03-docker/tasks/task-01-docker-wp.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/04-wordpress/00-wp-intro.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/04-wordpress/01-wp-install.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/04-wordpress/02-wp-structure.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/04-wordpress/03-wp-themes.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/04-wordpress/04-wp-plugins.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/04-wordpress/05-wp-custom-theme.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/04-wordpress/06-wp-custom-plugin.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/04-wordpress/tasks/task-01-install.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/04-wordpress/tasks/task-02-theme.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/05-frontend/00-ui-design.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/05-frontend/01-html-calc.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/05-frontend/02-css-calc.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/05-frontend/03-responsive.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/05-frontend/04-forms.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/05-frontend/tasks/task-01-layout.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/06-calculator/00-calc-logic.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/06-calculator/01-js-calculator.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/06-calculator/02-php-backend.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/06-calculator/03-ajax.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/06-calculator/04-database.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/06-calculator/05-save-orders.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/06-calculator/tasks/task-01-formula.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/06-calculator/tasks/task-02-ajax.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/07-integration/00-reverse-proxy.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/07-integration/01-cors.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/07-integration/02-subdomain.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/07-integration/03-deploy.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/07-integration/tasks/task-01-proxy.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/08-advanced/00-2d-canvas.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/08-advanced/01-svg-graphics.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/08-advanced/02-3d-threejs.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/08-advanced/03-webgl.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/08-advanced/04-optimization.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/09-reference/00-html-tags.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/09-reference/01-css-selectors.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/09-reference/02-css-flexbox.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/09-reference/03-css-grid.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/09-reference/04-css-units.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/09-reference/05-js-dom.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/09-reference/06-js-arrays.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/09-reference/07-php-basics.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/09-reference/08-sql-commands.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/09-reference/09-glossary.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/09-reference/10-useful-sites.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/09-reference/11-common-mistakes.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/10-tools/00-generators.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/10-tools/01-icons-fonts.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/10-tools/02-colors.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/10-tools/03-images.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/11-snippets/00-buttons.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/11-snippets/01-cards.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/11-snippets/02-forms.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/11-snippets/03-modals.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/11-snippets/04-loaders.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/12-security/00-web-security.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/13-seo-a11y/00-seo-basics.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/13-seo-a11y/01-accessibility.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/14-workflow/00-project-checklist.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/14-workflow/01-debugging.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/14-workflow/02-client-work.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/md/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/script.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/style.css" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings" synchronizationState="SYNCHRONIZE">
+    <execution>
+      <executable path="composer" />
+    </execution>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="CSS File" />
+        <option value="JavaScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="PhpWorkspaceProjectConfiguration" interpreter_name="PHP" />
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="3BMQpjBfK0L3th1H6c0LYLP4YL8" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.webide.settings.project.settings.php&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-e03c56caf84a-JavaScript-PS-252.23892.419" />
+        <option value="bundled-php-predefined-a98d8de5180a-c72577f2c82f-com.jetbrains.php.sharedIndexes-PS-252.23892.419" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Задача по умолчанию">
+      <changelist id="919cc5df-08ce-45c5-8458-e3de4ebff07c" name="Изменения" comment="" />
+      <created>1774296643791</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1774296643791</updated>
+      <workItem from="1774296644879" duration="2098000" />
+      <workItem from="1774298794104" duration="1371000" />
+      <workItem from="1774365051901" duration="270000" />
+      <workItem from="1774368638560" duration="2854000" />
+      <workItem from="1774465592156" duration="5668000" />
+      <workItem from="1774551793362" duration="90000" />
+      <workItem from="1774559818399" duration="469000" />
+      <workItem from="1774590936622" duration="1540000" />
+      <workItem from="1774613658392" duration="667000" />
+      <workItem from="1774617996324" duration="1233000" />
+      <workItem from="1774861270537" duration="13469000" />
+      <workItem from="1774893526252" duration="456000" />
+      <workItem from="1774895068618" duration="4620000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
